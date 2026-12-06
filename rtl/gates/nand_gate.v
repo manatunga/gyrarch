@@ -6,5 +6,12 @@ module nand_gate(
     input wire b,
     output wire out
 );
-    assign out = ~(a & b);
+    module and_gate(
+        .a(a),
+        .b(b),
+        .out(temp_out)
+    );
+    endmodule
+
+    assign out = ~temp_out;
 endmodule
