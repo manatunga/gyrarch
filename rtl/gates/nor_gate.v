@@ -6,12 +6,13 @@ module nor_gate(
     input wire b,
     output wire out
 );
-    module or_gate(
+    wire temp_out;
+
+    or_gate my_or (
         .a(a),
         .b(b),
         .out(temp_out)
     );
-    endmodule
 
     assign out = ~temp_out;
 endmodule
