@@ -9,6 +9,9 @@ a.out
 *.lxt
 *.lxt2
 
+# Build artifacts
+build/
+
 # Temporary simulation logs
 *.log
 
