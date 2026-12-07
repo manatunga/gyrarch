@@ -29,8 +29,8 @@ Below is the planned architecture at a glance as a stack:
         |            v                                                          |
         |   [  NORA Assembler   ]  --->  ( 16-bit Machine Code / .nora )        |
         +==================================+====================================+
-                                        | loads into ROM
-                                        v
+                                           | loads into ROM
+                                           v
         +=======================================================================+
         |                                                                       |
         |                    NORALITE COMPUTER SYSTEM (rtl/core/)               |
@@ -54,7 +54,7 @@ Below is the planned architecture at a glance as a stack:
         |   |                       +-------------------+                   |   |
         |   +---------------------------------------------------------------+   |
         +==================================^====================================+
-                                        | built from
+                                           | built from
         +==================================+====================================+
         |                                                                       |
         |                     HARDWARE BUILDING BLOCKS (rtl/)                   |
