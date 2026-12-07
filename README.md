@@ -67,8 +67,9 @@ Below is the planned architecture at a glance as a stack:
 
 ## Current Status
 
-- [x] Create Verilog modules for primitive logic gates (AND, OR, NOT, NAND, NOR, XOR, MUX and DMUX)
-- [ ] Create Verilog modules for multi-bus buses (Add16, Or16, etc.)
+- [x] Create Verilog modules for primitive logic gates (And, Or, Not, Nand, Nor, Xor, Mux and DMux)
+- [x] Create Verilog modules for 16-bit buses (And16, Or16, Not16 and Mux16)
+- [ ] Create Verilog modules for multi-way variants (Or8Way, Mux4Way16, Mux8Way16, DMux4Way, DMux8Way)
 
 ## Repository Structure
 
