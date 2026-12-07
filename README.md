@@ -1,6 +1,6 @@
-# GyrArch
+# Noralite
 
-GyrArch is a 16-bit, Hack-compatible computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and bytecode compiler.
+**Noralite** (No One Reads Assembly - Lite 🤫) is a 16-bit, Hack-compatible computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and bytecode compiler.
 
 Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
@@ -10,42 +10,23 @@ Built with a strict bottom-up philosophy, the project eliminates high-level blac
 
 ## Architecture
 
+Noralite follows a 16-bit computer architecture based on the Hack computer, a minimalistic general purpose computer.
+
+Below is the planned architecture at a glance as a stack:
+
 ```
-+-----------------------------------------------------------------------+
-
-|                           SOFTWARE TOOLCHAIN                          |
-+-----------------------------------------------------------------------+
-
-|  [TBA] Subset Source                                                  |
-|         │                                                             |
-|         ▼                                                             |
-|  Bytecode Compiler   ──►  Generates intermediate stack/VM bytecode    |
-|         │                                                             |
-|         ▼                                                             |
-|  Hack Assembler      ──►  Resolves symbols & emits 16-bit .hack ROM   |
-+-----------------------------------------------------------------------+
-                                    │
-                                    ▼  (16-bit Binary Instructions)
-+-----------------------------------------------------------------------+
-
-|                      SYNTHESIZABLE VERILOG RTL                        |
-+-----------------------------------------------------------------------+
-
-|  Top-Level Computer  ──►  Hack CPU · ROM32K · RAM16K · Screen / Kbd   |
-|         ▲                                                             |
-|         │                                                             |
-|  Arithmetic & Memory ──►  16-Bit ALU · Adders · DFF · Registers · PC  |
-|         ▲                                                             |
-|         │                                                             |
-|  Primitive Gates     ──►  NAND · NOT · AND · OR · XOR · MUX · DMUX    |
-+-----------------------------------------------------------------------+
+Sorry, I'll bring it up in a bit.
 ```
 
+## Current Status
+
+- [ ] Create Verilog modules for primitive logic gates (AND, OR, NOT, NAND, NOR, XOR, MUX and DMUX)
+- [ ] Create Verilog modules for composite logic gates
 
 ## Repository Structure
 
 ```
-kestrel-16/
+noralite/
 ├── rtl/                  # Synthesizable Verilog hardware
 │   ├── gates/            # Primitive & multi-bit logic gates
 │   ├── alu/              # Adders and 16-bit Hack ALU
@@ -64,4 +45,4 @@ kestrel-16/
 
 ## License
 
-(C) 2026 | [MIT License](LICENSE)
+(C) 2026 | Licensed under the [MIT License](LICENSE).
