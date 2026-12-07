@@ -1,75 +1,35 @@
 # Noralite
 
-> Current Status: Phase 1 — Gate Construction | Language: Verilog | Licensed Under: MIT License
+> Current Status: Phase 1 — Gate Construction [`COMPLETE`] (`NEXT`: Phase 2 — ALU) | Language: Verilog | Licensed Under: MIT License
 
-**Noralite** (_No One Reads Assembly - Lite_ 🤫) is a 16-bit, Hack-compatible computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and bytecode compiler.
+Noralite (_No One Reads Assembly_ Lite - *ahem* ) is a 32-bit, Hack-inspired computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and compiler.
 
 Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
--  Hardware RTL: Primitive logic gates, ALU, sequential registers, RAM, ROM, and a full 16-bit CPU.
-
--  Software Toolchain: A custom Hack assembler and a bytecode compiler targeting a subset of the [TBA] language.
+-  Hardware RTL: Primitive logic gates, 32-bit ALU, sequential registers, RAM, ROM, and a full 32-bit CPU.
+-  Software Toolchain: A custom assembler and a compiler targeting a subset of the C language.
 
 ## Architecture
 
-Noralite follows a 16-bit computer architecture based on the Hack computer, a minimalistic general purpose full-stack computer system.
+Noralite follows a 32-bit computer architecture inspired by the Hack computer, a minimalistic general-purpose full-stack computer system.
 
 Below is the planned architecture at a glance as a stack:
 
 ```
-        +=======================================================================+
-        |                                                                       |
-        |                        SOFTWARE TOOLCHAIN (src/)                      |
-        |                                                                       |
-        |   [ [TBA] Source Code ]                                               |
-        |            |                                                          |
-        |            v                                                          |
-        |   [ Bytecode Compiler ]  --->  ( VM / Intermediate Code )             |
-        |            |                                                          |
-        |            v                                                          |
-        |   [  NORA Assembler   ]  --->  ( 16-bit Machine Code / .nora )        |
-        +==================================+====================================+
-                                           | loads into ROM
-                                           v
-        +=======================================================================+
-        |                                                                       |
-        |                    NORALITE COMPUTER SYSTEM (rtl/core/)               |
-        |                                                                       |
-        |   +-----------------------+               +-----------------------+   |
-        |   |       ROM (32K)       |               |       MEMORY MAP      |   |
-        |   | (Instruction Memory)  |               |  - RAM16K (Data)      |   |
-        |   +-----------+-----------+               |  - Screen I/O (8K)    |   |
-        |               | instruction[15:0]         |  - Keyboard I/O (1)   |   |
-        |               |                           +---+---------------+---+   |
-        |               |                               |               ^       |
-        |               |                     inM[15:0] |   outM[15:0]  |       |
-        |               v                               v   addressM    |       |
-        |   +-----------------------------------------------------------+---+   |
-        |   |                           16-BIT CPU                          |   |
-        |   |                                                               |   |
-        |   |   +---------------+   +-------------------+   +-----------+   |   |
-        |   |   |    Control    |   |     Registers     |   |    ALU    |   |   |
-        |   |   |   & Decoder   |   |   [ A ]   [ D ]   |   |  (16-bit) |   |   |
-        |   |   +---------------+   |   [      PC     ] |   +-----------+   |   |
-        |   |                       +-------------------+                   |   |
-        |   +---------------------------------------------------------------+   |
-        +==================================^====================================+
-                                           | built from
-        +==================================+====================================+
-        |                                                                       |
-        |                     HARDWARE BUILDING BLOCKS (rtl/)                   |
-        |                                                                       |
-        |   [ memory/ ] : DFF -> Bit -> Register -> RAM8..RAM16K, PC            |
-        |   [ alu/    ] : HalfAdder -> FullAdder -> Add16, Inc16 -> Hack ALU    |
-        |   [ gates/  ] : NAND, NOT, AND, OR, XOR, MUX, DMUX (+ 16-bit/Multi)   |
-        +=======================================================================+
+Under construction...
 ```
 
 ## Current Status
 
-- [x] Create Verilog modules for primitive logic gates (And, Or, Not, Nand, Nor, Xor, Mux and DMux)
-- [x] Create Verilog modules for 16-bit buses (And16, Or16, Not16 and Mux16)
-- [ ] Create Verilog modules for multi-way variants (Or8Way, Mux4Way16, Mux8Way16, DMux4Way, DMux8Way)
+### Phase 1
+
+- [x] Create Verilog modules for primitive logic gates (And, Or, Not, Nand, Nor, Xor, Mux, and DMux)
+- [x] Create Verilog modules for 32-bit buses (And32, Or32, Not32, Xor32, and Mux32)
+- [x] Create Verilog modules for multi-way variants (Or32Way, Mux4Way32, Mux8Way32, DMux4Way, and DMux8Way)
+
+### Phase 2
+
+- [ ] Build 32-bit arithmetic circuits and ALU (HalfAdder, FullAdder, Add32, Inc32, and ALU32)
 
 ## Repository Structure
 
