@@ -1,14 +1,46 @@
-# Kestrel-16
+# GyrArch
 
-_Kestrel-16_ is a 16-bit Hack-compatible computer system built from primitive NAND gates in synthesizable Verilog. 
+GyrArch is a 16-bit, Hack-compatible computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and bytecode compiler.
 
-Essentially, it is an attempt to create and replicate the entire stack that covers from the most fundamental logic gates to a simple working general-purpose computer, with its own simulated CPU, RAM, ROM, an assembler, and a bytecode generator compiled from a subset of the [TBA] language.
+Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
-The project takes a bottom-up approach: the goal is for minimal usage of existing abstractions and design the entire computer, down to its minute hardware details, from scratch.
+-  Hardware RTL: Primitive logic gates, ALU, sequential registers, RAM, ROM, and a full 16-bit CPU.
+
+-  Software Toolchain: A custom Hack assembler and a bytecode compiler targeting a subset of the [TBA] language.
 
 ## Architecture
 
-TBD
+```
++-----------------------------------------------------------------------+
+
+|                           SOFTWARE TOOLCHAIN                          |
++-----------------------------------------------------------------------+
+
+|  [TBA] Subset Source                                                  |
+|         │                                                             |
+|         ▼                                                             |
+|  Bytecode Compiler   ──►  Generates intermediate stack/VM bytecode    |
+|         │                                                             |
+|         ▼                                                             |
+|  Hack Assembler      ──►  Resolves symbols & emits 16-bit .hack ROM   |
++-----------------------------------------------------------------------+
+                                    │
+                                    ▼  (16-bit Binary Instructions)
++-----------------------------------------------------------------------+
+
+|                      SYNTHESIZABLE VERILOG RTL                        |
++-----------------------------------------------------------------------+
+
+|  Top-Level Computer  ──►  Hack CPU · ROM32K · RAM16K · Screen / Kbd   |
+|         ▲                                                             |
+|         │                                                             |
+|  Arithmetic & Memory ──►  16-Bit ALU · Adders · DFF · Registers · PC  |
+|         ▲                                                             |
+|         │                                                             |
+|  Primitive Gates     ──►  NAND · NOT · AND · OR · XOR · MUX · DMUX    |
++-----------------------------------------------------------------------+
+```
+
 
 ## Repository Structure
 
@@ -32,4 +64,4 @@ kestrel-16/
 
 ## License
 
-TBD
+(C) 2026 | [MIT License](LICENSE)
