@@ -1,6 +1,8 @@
 # Noralite
 
-**Noralite** (No One Reads Assembly - Lite 🤫) is a 16-bit, Hack-compatible computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and bytecode compiler.
+> Current Status: Phase 1 — Gate Construction | Language: Verilog | Licensed Under: MIT License
+
+**Noralite** (_No One Reads Assembly - Lite_ 🤫) is a 16-bit, Hack-compatible computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and bytecode compiler.
 
 Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
@@ -10,18 +12,63 @@ Built with a strict bottom-up philosophy, the project eliminates high-level blac
 
 ## Architecture
 
-Noralite follows a 16-bit computer architecture based on the Hack computer, a minimalistic general purpose computer.
+Noralite follows a 16-bit computer architecture based on the Hack computer, a minimalistic general purpose full-stack computer system.
 
 Below is the planned architecture at a glance as a stack:
 
 ```
-Sorry, I'll bring it up in a bit.
+        +=======================================================================+
+        |                                                                       |
+        |                        SOFTWARE TOOLCHAIN (src/)                      |
+        |                                                                       |
+        |   [ [TBA] Source Code ]                                               |
+        |            |                                                          |
+        |            v                                                          |
+        |   [ Bytecode Compiler ]  --->  ( VM / Intermediate Code )             |
+        |            |                                                          |
+        |            v                                                          |
+        |   [  NORA Assembler   ]  --->  ( 16-bit Machine Code / .nora )        |
+        +==================================+====================================+
+                                        | loads into ROM
+                                        v
+        +=======================================================================+
+        |                                                                       |
+        |                    NORALITE COMPUTER SYSTEM (rtl/core/)               |
+        |                                                                       |
+        |   +-----------------------+               +-----------------------+   |
+        |   |       ROM (32K)       |               |       MEMORY MAP      |   |
+        |   | (Instruction Memory)  |               |  - RAM16K (Data)      |   |
+        |   +-----------+-----------+               |  - Screen I/O (8K)    |   |
+        |               | instruction[15:0]         |  - Keyboard I/O (1)   |   |
+        |               |                           +---+---------------+---+   |
+        |               |                               |               ^       |
+        |               |                     inM[15:0] |   outM[15:0]  |       |
+        |               v                               v   addressM    |       |
+        |   +-----------------------------------------------------------+---+   |
+        |   |                           16-BIT CPU                          |   |
+        |   |                                                               |   |
+        |   |   +---------------+   +-------------------+   +-----------+   |   |
+        |   |   |    Control    |   |     Registers     |   |    ALU    |   |   |
+        |   |   |   & Decoder   |   |   [ A ]   [ D ]   |   |  (16-bit) |   |   |
+        |   |   +---------------+   |   [      PC     ] |   +-----------+   |   |
+        |   |                       +-------------------+                   |   |
+        |   +---------------------------------------------------------------+   |
+        +==================================^====================================+
+                                        | built from
+        +==================================+====================================+
+        |                                                                       |
+        |                     HARDWARE BUILDING BLOCKS (rtl/)                   |
+        |                                                                       |
+        |   [ memory/ ] : DFF -> Bit -> Register -> RAM8..RAM16K, PC            |
+        |   [ alu/    ] : HalfAdder -> FullAdder -> Add16, Inc16 -> Hack ALU    |
+        |   [ gates/  ] : NAND, NOT, AND, OR, XOR, MUX, DMUX (+ 16-bit/Multi)   |
+        +=======================================================================+
 ```
 
 ## Current Status
 
-- [ ] Create Verilog modules for primitive logic gates (AND, OR, NOT, NAND, NOR, XOR, MUX and DMUX)
-- [ ] Create Verilog modules for composite logic gates
+- [x] Create Verilog modules for primitive logic gates (AND, OR, NOT, NAND, NOR, XOR, MUX and DMUX)
+- [ ] Create Verilog modules for multi-bus buses (Add16, Or16, etc.)
 
 ## Repository Structure
 
