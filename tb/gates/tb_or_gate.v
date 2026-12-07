@@ -29,7 +29,7 @@ module tb_or_gate;
         a = 1; b = 1; #10;
         assert(out === 1) else $fatal(1, "Test case 4 FAIL: a=1, b=1, expected out=1, got out=%b", out);
 
-        $display("PASS: All and_gate test cases passed!");
+        $display("PASS: All or_gate test cases passed!");
 
         $finish(0);
     end

@@ -2,8 +2,8 @@
 // Description: A single-input NOT gate moudle in Verilog. Outputs a high signal (1) 
 //              when the input is low (0) and vice versa.
 module not_gate(
-    input wire a,
+    input wire in,
     output wire out
 );
-    assign out = ~a;
+    assign out = ~in;
 endmodule

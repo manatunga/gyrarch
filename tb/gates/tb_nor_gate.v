@@ -29,7 +29,7 @@ module tb_nor_gate;
         a = 1; b = 1; #10;
         assert(out === 0) else $fatal(1, "Test case 4 FAIL: a=1, b=1, expected out=0, got out=%b", out);
 
-        $display("PASS: All nand_gate test cases passed!");
+        $display("PASS: All nor_gate test cases passed!");
 
         $finish(0);
     end

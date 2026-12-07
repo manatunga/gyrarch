@@ -14,5 +14,8 @@ module nor_gate(
         .out(temp_out)
     );
 
-    assign out = ~temp_out;
+    not_gate my_not (
+        .in(temp_out),
+        .out(out)
+    );
 endmodule
