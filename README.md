@@ -1,13 +1,15 @@
-# Noralite
+# NORAlite
 
-> Current Status: Phase 1 — Gate Construction [`COMPLETE`] (`NEXT`: Phase 2 — ALU) | Language: Verilog | Licensed Under: MIT License
+> Current Status: Phase 2 — Building the 32-bit ALU | Language: Verilog | Licensed Under: MIT License
 
-Noralite (_No One Reads Assembly_ Lite - *ahem* ) is a 32-bit, Hack-inspired computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and compiler.
+**NORAlite*** is a 32-bit, Hack-inspired computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and compiler.
 
 Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
 -  Hardware RTL: Primitive logic gates, 32-bit ALU, sequential registers, RAM, ROM, and a full 32-bit CPU.
 -  Software Toolchain: A custom assembler and a compiler targeting a subset of the C language.
+
+*Fun fact: NORA is an abbrevation for "_No One Reads Assembly_"... haha, pretty cool, right...?
 
 ## Architecture
 
@@ -29,7 +31,8 @@ Under construction...
 
 ### Phase 2
 
-- [ ] Build 32-bit arithmetic circuits and ALU (HalfAdder, FullAdder, Add32, Inc32, and ALU32)
+- [ ] Build 32-bit arithmetic circuits for the ALU (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
+- [ ] Build the 32-bit Arithmatic Logic Unit (ALU32)
 
 ## Repository Structure
 
@@ -37,7 +40,7 @@ Under construction...
 noralite/
 ├── rtl/                  # Synthesizable Verilog hardware
 │   ├── gates/            # Primitive & multi-bit logic gates
-│   ├── alu/              # Adders and 16-bit Hack ALU
+│   ├── alu/              # Adders and 32-bit ALU
 │   ├── memory/           # Registers, RAM blocks, and Program Counter
 │   └── core/             # CPU, Memory map, ROM, and top-level Computer
 ├── tb/                   # Verilog testbenches mirroring rtl/
