@@ -1,19 +1,19 @@
 # NORAlite
 
-> Current Status: Phase 2 — Building the 32-bit ALU | Language: Verilog | Licensed Under: MIT License
+> Current Status: Phase 2 — Building the RV32I ALU | Language: Verilog, C/C++ | Licensed Under: MIT License
 
-**NORAlite*** is a 32-bit, Hack-inspired computer system engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler and compiler.
+**NORAlite*** is a 32-bit (RV32I) computer system based on the RISC-V architecture, engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler, operating system, and compiler.
 
 Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
--  Hardware RTL: Primitive logic gates, 32-bit ALU, sequential registers, RAM, ROM, and a full 32-bit CPU.
--  Software Toolchain: A custom assembler and a compiler targeting a subset of the C language.
+- Hardware RTL: Primitive logic gates, 32-bit ALU, sequential registers, RAM, ROM, and a full 32-bit CPU.
+- Software Toolchain: A custom assembler and a compiler targeting either a subset of C or a custom language (under consideration).
 
-*Fun fact: NORA is an abbrevation for "_No One Reads Assembly_"... haha, pretty cool, right...?
+*\*Fun fact: NORA stands for "No One Reads Assembly".*
 
 ## Architecture
 
-Noralite follows a 32-bit computer architecture inspired by the Hack computer, a minimalistic general-purpose full-stack computer system.
+NORAlite implements a minimalistic, general-purpose full-stack computer system based on the RISC-V RV32I instruction set.
 
 Below is the planned architecture at a glance as a stack:
 
@@ -31,8 +31,8 @@ Under construction...
 
 ### Phase 2
 
-- [ ] Build 32-bit arithmetic circuits for the ALU (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
-- [ ] Build the 32-bit Arithmatic Logic Unit (ALU32)
+- [x] Build 32-bit arithmetic circuits for ALU32 (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
+- [ ] Build the 32-bit RV32I Arithmatic Logic Unit (ALU32)
 
 ## Repository Structure
 
