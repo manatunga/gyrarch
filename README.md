@@ -1,6 +1,6 @@
 # NORAlite
 
-> Current Status: Phase 2 — Building the RV32I ALU | Language: Verilog, C/C++ | Licensed Under: MIT License
+> Current Status: Phase 3 - Memory | Language: Verilog, C/C++ | Licensed Under: MIT License
 
 **NORAlite*** is a 32-bit (RV32I) computer system based on the RISC-V architecture, engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler, operating system, and compiler.
 
@@ -32,7 +32,7 @@ Under construction...
 ### Phase 2
 
 - [x] Build 32-bit arithmetic circuits for ALU32 (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
-- [ ] Build the 32-bit RV32I Arithmatic Logic Unit (ALU32)
+- [X] Build the 32-bit RV32I Arithmatic Logic Unit (ALU32)
 
 ## Repository Structure
 
