@@ -9,8 +9,6 @@ module tb_not_gate;
     );
 
     initial begin
-        $monitor("Time: %0t | in=%b | out=%b", $time, in, out);
-
         // Test case 1: a=0
         in = 0; #10;
         assert(out === 1) else $fatal(1, "Test case 1 FAIL: in=0, expected out=1, got out=%b", out);

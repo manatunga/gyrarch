@@ -11,8 +11,6 @@ module tb_nand_gate;
     );
 
     initial begin
-        $monitor("Time: %0t | a=%b, b=%b | out=%b", $time, a, b, out);
-
         // Test case 1: a=0, b=0
         a = 0; b = 0; #10;
         assert(out === 1) else $fatal(1, "Test case 1 FAIL: a=0, b=0, expected out=1, got out=%b", out);

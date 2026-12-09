@@ -11,8 +11,6 @@ module tb_xor_gate;
     );
 
     initial begin
-        $monitor("Time: %0t | a=%b, b=%b | out=%b", $time, a, b, out);
-
         // Test case 1: a=0, b=0
         a = 0; b = 0; #10;
         assert(out === 0) else $fatal(1, "Test case 1 FAIL: a=0, b=0, expected out=0, got out=%b", out);

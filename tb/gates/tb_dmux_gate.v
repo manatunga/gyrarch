@@ -13,8 +13,6 @@ module tb_dmux_gate;
     );
 
     initial begin
-        $monitor("Time: %0t | in=%b, sel=%b | a=%b, b=%b", $time, in, sel, a, b);
-
         // Test case 1: in=0, sel=0
         in = 0; sel = 0; #10;
         assert(a === 0 && b === 0) else $fatal(1, "Test case 1 FAIL: in=0, sel=0, expected a=0 b=0, got a=%b b=%b", a, b);

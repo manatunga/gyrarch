@@ -23,16 +23,23 @@ Under construction...
 
 ## Current Status
 
-### Phase 1
+### Phase 1 - Logic Gates Foundation
 
 - [x] Create Verilog modules for primitive logic gates (And, Or, Not, Nand, Nor, Xor, Mux, and DMux)
 - [x] Create Verilog modules for 32-bit buses (And32, Or32, Not32, Xor32, and Mux32)
 - [x] Create Verilog modules for multi-way variants (Or32Way, Mux4Way32, Mux8Way32, DMux4Way, and DMux8Way)
 
-### Phase 2
+### Phase 2 - Arithmetic Logic Unit
 
 - [x] Build 32-bit arithmetic circuits for ALU32 (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
 - [X] Build the 32-bit RV32I Arithmatic Logic Unit (ALU32)
+
+### Phase 3 - Sequential Logic, Memory and Counter
+
+- [x] Construct DFF, a 1-bit and 32-bit loadable registers
+- [ ] Construct the 32 general-purpose 32-bit registers
+- [ ] Construct the Program Counter (PC)
+- [ ] Construct the memory modules (Instruction Memory and Data Memory)
 
 ## Repository Structure
 

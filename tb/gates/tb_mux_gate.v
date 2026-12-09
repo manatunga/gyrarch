@@ -13,8 +13,6 @@ module tb_mux_gate;
     );
 
     initial begin
-        $monitor("Time: %0t | a=%b, b=%b, sel=%b | out=%b", $time, a, b, sel, out);
-
         // Test case 1: a=0, b=0, sel=0
         a = 0; b = 0; sel = 0; #10;
         assert(out === 0) else $fatal(1, "Test case 1 FAIL: a=0, b=0, sel=0, expected out=0, got out=%b", out);
