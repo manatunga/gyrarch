@@ -37,7 +37,7 @@ Under construction...
 ### Phase 3 - Sequential Logic, Memory and Counter
 
 - [x] Construct DFF, a 1-bit and 32-bit loadable registers
-- [ ] Construct the 32 general-purpose 32-bit registers
+- [x] Construct the 32 general-purpose 32-bit registers (Register File)
 - [ ] Construct the Program Counter (PC)
 - [ ] Construct the memory modules (Instruction Memory and Data Memory)
 
