@@ -21,7 +21,7 @@ module bit_reg(
     );
 
     mux_gate mux_rst (
-        .a(mux_out),
+        .a(mux1_out),
         .b(1'b0),
         .sel(rst),
         .out(mux2_out)

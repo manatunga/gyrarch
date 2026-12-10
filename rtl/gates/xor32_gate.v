@@ -4,7 +4,7 @@
 module xor32_gate(
     input wire [31:0] a,
     input wire [31:0] b,
-    input wire [31:0] out
+    output wire [31:0] out
 );
     xor_gate my_xor [31:0] (
         .a(a),

@@ -110,6 +110,8 @@ module alu32(
         .out(slt_bit)
     );
 
+    wire [31:0] alu_out;
+
     mux8way32_gate alu_final (
         .a(add_sub_out),
         .b(shift_out),
@@ -120,13 +122,13 @@ module alu32(
         .g(or32_out),
         .h(and32_out),
         .sel(alu_op[2:0]),
-        .out(out)
+        .out(alu_out)
     );
 
     wire temp_zero;
 
     or32way_gate zero_temp (
-        .in(out),
+        .in(alu_out),
         .out(temp_zero)
     );
 
@@ -134,4 +136,6 @@ module alu32(
         .in(temp_zero),
         .out(zero)
     );
+
+    assign out = alu_out;
 endmodule
