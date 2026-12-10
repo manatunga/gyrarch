@@ -46,7 +46,7 @@ Under construction...
 
 ### Phase 4 - Central Processing Unit
 
-- [ ] Build the Immediate Generator module (Sign Extension Unit)
+- [x] Build the Immediate Generator module (Sign Extension Unit)
 - [ ] Construct the branch comparator unit module
 - [ ] Create the Load-Store unit (LSU)
 - [ ] Implement the Instruction Decoder and Control unit
