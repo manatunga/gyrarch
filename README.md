@@ -1,6 +1,6 @@
 # NORAlite
 
-> Current Status: Phase 3 - Memory | Language: Verilog, C/C++ | Licensed Under: MIT License
+> Current Status: Phase 4 - Assembling the CPU and core logic | Language: Verilog, C/C++ | Licensed Under: MIT License
 
 **NORAlite*** is a 32-bit (RV32I) computer system based on the RISC-V architecture, engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler, operating system, and compiler.
 
@@ -13,7 +13,11 @@ Built with a strict bottom-up philosophy, the project eliminates high-level blac
 
 ## Architecture
 
-NORAlite implements a minimalistic, general-purpose full-stack computer system based on the RISC-V RV32I instruction set.
+NORAlite implements a minimalistic, general-purpose full-stack computer system based on the 32-bit RISC-V integer base set (RV32I).
+
+At the core of its hardware, NORAlite houses a Harvard-style single-cycle processor, housing core components (ALU, program counter, 32 general-purpose registers, branch unit, control unit and LSU). Strip away all abstraction, and the hardware of NORAlite is basically an amalgamation of self-created primitive logic gates (AND, OR, NOT).
+
+Alongside the RISC-V CPU, NORAlite also contains dedicated RAM and ROM modules, wired into the CPU at a top-level computer module. This paves way for much more convinient testing, as well as allows for potential modular upgrades in the future.
 
 Below is the planned architecture at a glance as a stack:
 
@@ -32,14 +36,21 @@ Under construction...
 ### Phase 2 - Arithmetic Logic Unit
 
 - [x] Build 32-bit arithmetic circuits for ALU32 (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
-- [X] Build the 32-bit RV32I Arithmatic Logic Unit (ALU32)
+- [X] Build the 32-bit Arithmatic Logic Unit (ALU32)
 
-### Phase 3 - Sequential Logic, Memory and Counter
+### Phase 3 - Sequential Logic, Registers and Counter
 
-- [x] Construct DFF, a 1-bit and 32-bit loadable registers
+- [x] Construct the Data Flip Flop, 1-bit and 32-bit loadable registers
 - [x] Construct the 32 general-purpose 32-bit registers (Register File)
-- [ ] Construct the Program Counter (PC)
-- [ ] Construct the memory modules (Instruction Memory and Data Memory)
+- [x] Construct the Program Counter (PC)
+
+### Phase 4 - Central Processing Unit
+
+- [ ] Build the Immediate Generator module (Sign Extension Unit)
+- [ ] Construct the branch comparator unit module
+- [ ] Create the Load-Store unit (LSU)
+- [ ] Implement the Instruction Decoder and Control unit
+- [ ] Assemble NORAlite's RV32I Central Processing Unit
 
 ## Repository Structure
 
