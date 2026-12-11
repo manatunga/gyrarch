@@ -2,14 +2,14 @@
 
 > Current Status: Phase 4 - Assembling the CPU and core logic | Language: Verilog, C/C++ | Licensed Under: MIT License
 
-**NORAlite*** is a 32-bit (RV32I) computer system based on the RISC-V architecture, engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler, operating system, and compiler.
+**NORAlite\*** is a 32-bit (RV32I) computer system based on the RISC-V architecture, engineered from scratch in synthesizable Verilog — spanning primitive logic gates up to a custom assembler, operating system, and compiler.
 
 Built with a strict bottom-up philosophy, the project eliminates high-level black-box abstractions to reconstruct every layer of a general-purpose computing stack:
 
 - Hardware RTL: Primitive logic gates, 32-bit ALU, sequential registers, RAM, ROM, and a full 32-bit CPU.
 - Software Toolchain: A custom assembler and a compiler targeting either a subset of C or a custom language (under consideration).
 
-*\*Fun fact: NORA stands for "No One Reads Assembly".*
+_\*Fun fact: NORA stands for "No One Reads Assembly"._
 
 ## Architecture
 
@@ -31,12 +31,12 @@ Under construction...
 
 - [x] Create Verilog modules for primitive logic gates (And, Or, Not, Nand, Nor, Xor, Mux, and DMux)
 - [x] Create Verilog modules for 32-bit buses (And32, Or32, Not32, Xor32, and Mux32)
-- [x] Create Verilog modules for multi-way variants (Or32Way, Mux4Way32, Mux8Way32, DMux4Way, and DMux8Way)
+- [x] Create Verilog modules for multi-way variants (Or32Way, Mux4Way, Mux8Way, Mux4Way32, Mux8Way32, DMux4Way, and DMux8Way)
 
 ### Phase 2 - Arithmetic Logic Unit
 
 - [x] Build 32-bit arithmetic circuits for ALU32 (HalfAdder, FullAdder, Add32, Inc32, BarrelShifter32)
-- [X] Build the 32-bit Arithmatic Logic Unit (ALU32)
+- [x] Build the 32-bit Arithmatic Logic Unit (ALU32)
 
 ### Phase 3 - Sequential Logic, Registers and Counter
 
@@ -47,7 +47,7 @@ Under construction...
 ### Phase 4 - Central Processing Unit
 
 - [x] Build the Immediate Generator module (Sign Extension Unit)
-- [ ] Construct the branch comparator unit module
+- [x] Construct the branch comparator unit module
 - [ ] Create the Load-Store unit (LSU)
 - [ ] Implement the Instruction Decoder and Control unit
 - [ ] Assemble NORAlite's RV32I Central Processing Unit
