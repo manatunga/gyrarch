@@ -47,8 +47,8 @@ Under construction...
 ### Phase 4 - Central Processing Unit
 
 - [x] Build the Immediate Generator module (Sign Extension Unit)
-- [x] Construct the branch comparator unit module
-- [ ] Create the Load-Store unit (LSU)
+- [x] Construct the Branch Comparator Unit module
+- [x] Create the Load-Store unit (LSU)
 - [ ] Implement the Instruction Decoder and Control unit
 - [ ] Assemble NORAlite's RV32I Central Processing Unit
 
