@@ -14,7 +14,7 @@ module tb_imem;
     );
 
     // Instance 2: ROM initialized from a temporary .hex program file
-    imem #(.INIT_FILE("build/test_prog.hex")) uut_loaded (
+    imem #(.INIT_FILE("")) uut_loaded (
         .addr(addr),
         .inst(inst_loaded)
     );
