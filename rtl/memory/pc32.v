@@ -10,7 +10,8 @@ module pc32(
     input wire rst,
     input wire load,
     input wire [31:0] in,
-    output wire [31:0] out
+    output wire [31:0] out,
+    output wire [31:0] pc_plus_4
 );
     wire [31:0] inc4_out;
     wire unused_cout;
@@ -22,6 +23,8 @@ module pc32(
         .sum(inc4_out),
         .cout(unused_cout)
     );
+
+    assign pc_plus_4 = inc4_out;
 
     wire [31:0] next_pc;
 
