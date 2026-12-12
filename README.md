@@ -104,8 +104,8 @@ make test
 
 ### Phase 5 - Hardware SoC Layer
 
-- [ ] Construct the instruction Read-Only Memory (ROM)
-- [ ] Build the data Random Access Memory (RAM)
+- [x] Construct the instruction Read-Only Memory (ROM)
+- [x] Build the data Random Access Memory (RAM)
 - [ ] Create the memory address decoder
 - [ ] Add memory-mapped I/O (MMIO)
 - [ ] Assemble the NORAlite SoC
