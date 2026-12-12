@@ -49,7 +49,7 @@ Under construction...
 - [x] Build the Immediate Generator module (Sign Extension Unit)
 - [x] Construct the Branch Comparator Unit module
 - [x] Create the Load-Store unit (LSU)
-- [ ] Implement the Instruction Decoder and Control unit
+- [x] Implement the Instruction Decoder and Control unit
 - [ ] Assemble NORAlite's RV32I Central Processing Unit
 
 ## Repository Structure
