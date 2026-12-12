@@ -81,7 +81,7 @@ make test
 
 - [x] Create Verilog modules for primitive logic gates (And, Or, Not, Nand, Nor, Xor, Mux, and DMux)
 - [x] Construct Verilog modules for 32-bit buses (And32, Or32, Not32, Xor32, and Mux32)
-- [x] Build Verilog modules for multi-way variants (Or32Way, Mux4Way, Mux8Way, Mux4Way32, Mux8Way32, DMux4Way, and DMux8Way)
+- [x] Build Verilog modules for multi-way variants (Or32Way, Nor32Way, Mux4Way, Mux8Way, Mux4Way32, Mux8Way32, DMux4Way, and DMux8Way)
 
 ### Phase 2 - Arithmetic Logic Unit
 
@@ -106,7 +106,7 @@ make test
 
 - [x] Construct the instruction Read-Only Memory (ROM)
 - [x] Build the data Random Access Memory (RAM)
-- [ ] Create the memory address decoder
+- [x] Create the memory address decoder
 - [ ] Add memory-mapped I/O (MMIO)
 - [ ] Assemble the NORAlite SoC
 
